@@ -1,0 +1,6 @@
+candidate_id,years_experience,keyword_match_ratio,university_tier_score,employment_gap_months
+SYN-001,3.5,0.62,2,0
+SYN-002,1.0,0.35,1,14
+SYN-003,7.0,0.81,3,0
+SYN-004,0.5,0.20,0,26
+SYN-005,4.2,0.55,2,3
